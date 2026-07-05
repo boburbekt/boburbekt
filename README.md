@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Boburbek 👋
 
-<!--
-**boburbekt/boburbekt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer from Uzbekistan, focused on building real-world
+business software — ERP, CRM, POS, and fintech systems — with the Vue ecosystem.
 
-Here are some ideas to get you started:
+### 🛠 Stack
+- **Framework:** Vue 3, Nuxt.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **State / Build:** Pinia, Vite
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 What I'm working on
+- ERP / CRM / POS systems
+- Fintech dashboards and platforms
+- AI-integrated web apps
+
+### 🚀 Featured projects
+- [inglizMini](https://github.com/boburbekt/inglizMini) — AI / OpenAI-integrated learning app
+- [insellNew](https://github.com/boburbekt/insellNew) — Vue 3 + TypeScript platform
+- [audit_landing](https://github.com/boburbekt/audit_landing) — Nuxt 3 landing page
+
+### 📫 Contact
+- Email: (your email)
+- LinkedIn: (your link)
