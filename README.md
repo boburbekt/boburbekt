@@ -29,9 +29,10 @@ and reporting modules.
 
 | Project | Description | Stack |
 |---|---|---|
-| [insellNew](https://github.com/boburbekt/insellNew) | POS & sales management platform — products, orders, reports | `Vue 3` `TypeScript` `Pinia` |
-| [inglizMini](https://github.com/boburbekt/inglizMini) | AI-powered English learning app with OpenAI integration | `Vue 3` `OpenAI API` |
-| [audit_landing](https://github.com/boburbekt/audit_landing) | Marketing landing page for an audit firm | `Nuxt 3` `Tailwind` |
+| [catalog-frontend](https://github.com/boburbekt/catalog-frontend) | Multi-tenant furniture catalog — SSR storefront + admin panel | `Nuxt 4` `Vue 3` `TypeScript` |
+| [catalog-backend](https://github.com/boburbekt/catalog-backend) | REST API for the catalog — tenant tokens, QR codes, Telegram order alerts | `FastAPI` `SQLAlchemy 2` `PostgreSQL` |
+| [insellNew](https://github.com/boburbekt/insellNew) | POS & sales management — products, orders, inventory, reports | `Vue 3` `TypeScript` `Pinia` |
+| [inglizMini](https://github.com/boburbekt/inglizMini) · [live ↗](https://writing-task2.vercel.app) | IELTS Writing Task 2 practice app — 170+ questions, Uzbek UI | `Vue 3` `Vercel` 
 
 ---
 
